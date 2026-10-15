@@ -11,7 +11,7 @@ library_name: pytorch
 
 StabilityArc is a cross-protein model for predicting protein stability landscapes from sequence. A frozen [ESMC-600M](https://huggingface.co/biohub/esmc-600m-2024-12) encoder provides residue representations; a shared four-layer RoPE transformer predicts substitution effects across the sequence. A symmetric, contact-aware residual supports scoring simultaneous substitutions.
 
-This release accompanies the manuscript **StabilityArc: Decoding Protein Sequence Embeddings into Generalizable Stability Landscapes**, by Aaron L. Feller, Andrew D. Ellington, and Claus O. Wilke.
+This release accompanies the manuscript **StabilityArc: Decoding Protein Sequence Embeddings into Generalizable Stability Landscapes**, by Aaron L. Feller, Andrew D. Ellington, and Claus O. Wilke. If you use this model, please cite the [manuscript from arxiv](https://arxiv.org/abs/2610.00742).
 
 ## Repository contents
 
